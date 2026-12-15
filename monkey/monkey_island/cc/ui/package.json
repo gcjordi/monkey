@@ -26,7 +26,7 @@
   ],
   "devDependencies": {
     "@babel/cli": "7.21.0",
-    "@babel/core": "7.21.0",
+    "@babel/core": "7.29.19",
     "@babel/eslint-parser": "^7.19.1",
     "@babel/plugin-proposal-class-properties": "7.18.6",
     "@babel/plugin-transform-runtime": "7.21.0",
@@ -48,7 +48,7 @@
     "fork-ts-checker-webpack-plugin": "7.3.0",
     "html-loader": "4.2.0",
     "html-webpack-plugin": "5.5.0",
-    "npm": "9.6.0",
+    "npm": "12.2.3",
     "rimraf": "4.2.0",
     "sass": "1.58.3",
     "sass-loader": "13.2.0",
@@ -59,7 +59,7 @@
     "typescript": "4.9.5",
     "webpack": "5.76.0",
     "webpack-cli": "5.0.1",
-    "webpack-dev-server": "4.11.1"
+    "webpack-dev-server": "6.3.0"
   },
   "dependencies": {
     "@apidevtools/json-schema-ref-parser": "10.1.0",
@@ -84,7 +84,7 @@
     "email-validator": "^2.0.4",
     "file-saver": "2.0.5",
     "json-schema-merge-allof": "0.8.1",
-    "lodash": "4.17.21",
+    "lodash": "4.18.1",
     "mui-datatables": "^3.8.5",
     "node-polyfill-webpack-plugin": "2.0.1",
     "normalize.css": "8.0.1",
@@ -100,7 +100,7 @@
     "react-graph-vis": "1.0.7",
     "react-json-tree": "0.18.0",
     "react-markdown": "8.0.5",
-    "react-router-dom": "6.8.2",
+    "react-router-dom": "6.30.6",
     "react-spinners": "0.13.8",
     "react-table": "^6.11.5",
     "react-timer-hook": "^3.0.5",
